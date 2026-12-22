@@ -16,3 +16,6 @@ cmake_install.cmake
 
 # vcpkg caches
 vcpkg_installed/
+vcpkg/
+*.log
+*.bak
