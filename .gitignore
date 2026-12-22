@@ -1,0 +1,18 @@
+# Build outputs
+build/
+out/
+bin/
+obj/
+*.exe
+*.pdb
+*.ilk
+
+# Visual Studio / VS Code / CMake
+.vs/
+.vscode/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# vcpkg caches
+vcpkg_installed/
